@@ -1,0 +1,166 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #fffaf2;
+    color: #333;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 80px;
+    background: #fff;
+}
+
+.logo span {
+    font-size: 26px;
+    color: #ef6c4d;
+    font-weight: bold;
+}
+
+.nav {
+    display: flex;
+    gap: 30px;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #333;
+}
+
+.btn-primary {
+    background: #ef6c4d;
+    color: #fff;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.hero {
+    height: 520px;
+
+    background:
+        linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+        url("images/Section.png") center / cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-content {
+    text-align: center;
+    color: #fff;
+    max-width: 800px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.featured {
+    padding: 80px;
+    text-align: center;
+}
+
+.featured h2 {
+    font-size: 36px;
+    color: #ef6c4d;
+    margin-bottom: 50px;
+}
+
+.card-list {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.card {
+    width: 300px;
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    text-align: left;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card h3 {
+    padding: 15px;
+}
+
+.card span {
+    padding: 0 15px 20px;
+    display: block;
+    color: #ef6c4d;
+}
+
+
+.menu {
+    padding: 80px;
+    background: #fff3e8;
+    text-align: center;
+}
+
+.menu h2 {
+    font-size: 36px;
+    color: #ef6c4d;
+    margin-bottom: 50px;
+}
+
+.menu-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.menu-item {
+    width: 300px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.menu-item span:last-child {
+    color: #ef6c4d;
+}
+
+
+.footer {
+    background: #3b2f2f;
+    color: #fff;
+    display: flex;
+    justify-content: space-around;
+    padding: 60px 80px;
+}
+
+.footer h3 {
+    color: #ef6c4d;
+    margin-bottom: 15px;
+}
+
+.footer-col p {
+    margin-bottom: 8px;
+}
